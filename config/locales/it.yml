@@ -51,7 +51,10 @@ it:
       only_day: "%e"
       short: "%e. %b"
     month_names: [~, Gennaio, Febbraio, Marzo, Aprile, Maggio, Giugno, Luglio, Agosto, Settembre, Ottobre, Novembre, Dicembre]
-    order: [:day, :month, :year]
+    order:
+      - :day
+      - :month
+      - :year
   delete_layout: "Cancella Layout"  
   delete_pages: "Cancella {{pages}}"  
   delete_snippet: 'Cancella Snippet'
