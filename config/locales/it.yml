@@ -8,8 +8,8 @@ it:
         invalid: 'formato non valido' #invalid_format
         not_a_number: "dev'essere un numero" # must be number
         taken: 'già utilizzato' # name_in_use
-        too_long: '{{count}} caratteri al massimo' # character_limit
-        too_short: '{{count}} caratteri al minimo' # character_minimum
+        too_long: '%{count} caratteri al massimo' # character_limit
+        too_short: '%{count} caratteri al minimo' # character_minimum
       models:
         page:
           attributes:
@@ -28,11 +28,11 @@ it:
   add_tab: "Aggiungi tab"   
   admin: "Amministratore" 
   available_tags: "Tag disponibili"
-  available_tags_for: 'Tag disponibili per {{name}}'
+  available_tags_for: 'Tag disponibili per %{name}'
   body: "Body"  
   breadcrumb: 'Traccia'
   buttons:
-    create: "Crea {{name}}"     
+    create: "Crea %{name}"     
     save_and_continue: "Salva e continua"
     save_changes: "Salva le modifiche"  
   cancel: "Annulla"
@@ -40,7 +40,7 @@ it:
   close: "Chiudi"
   content: 'Contenuto'
   content_type: "Content-Type (tipo)"    
-  creating_status: 'Creo {{model}}&#8230;'
+  creating_status: 'Creo %{model}&#8230;'
   date:
     abbr_day_names: [Do, Lu, Ma, Me, Gi, Ve, Sa]
     abbr_month_names: [~, Gen, Feb, Mar, Apr, Mag, Giu, Lug, Ago, Set, Ott, Nov, Dic]
@@ -56,7 +56,7 @@ it:
       - :month
       - :year
   delete_layout: "Cancella Layout"  
-  delete_pages: "Cancella {{pages}}"  
+  delete_pages: "Cancella %{pages}"  
   delete_snippet: 'Cancella Snippet'
   delete_user: 'Cancella Utente'
   description: 'Descrizione'
@@ -119,15 +119,15 @@ it:
   remove: 'Rimuovi'
   remove_layout: "Rimuovi Layout" 
   remove_page: 'Rimuovi Pagina'
-  remove_pages: "Rimuovi {{pages}}" 
+  remove_pages: "Rimuovi %{pages}" 
   remove_tab: "Rimuovi tab"  
   remove_user: 'Rimuovi utente'
   required: "Obbligatorio"  
   resource_controller:
-    not_found: "{{humanized_model_name}} non trovato."
-    removed: "{{humanized_model_name}} rimosso."  
-    saved: "{{humanized_model_name}} salvato."
-    update_conflict: "{{humanized_model_name}} è stato modificato dopo il salvataggio, è possibile che delle modifiche siano perse." 
+    not_found: "%{humanized_model_name} non trovato."
+    removed: "%{humanized_model_name} rimosso."  
+    saved: "%{humanized_model_name} salvato."
+    update_conflict: "%{humanized_model_name} è stato modificato dopo il salvataggio, è possibile che delle modifiche siano perse." 
     validation_errors: "Dati non validi. Prego controllare l'esattezza e completezza dei dati."
   reviewed: "Riveduto"
   roles: "Ruoli"    
@@ -151,7 +151,7 @@ it:
     layouts:
       remove_warning: "Confermi la <strong class='warning'>cancellazione</strong> del layout salvato?"  
     pages: 
-      remove_warning: "Confermi la <strong class='warning'>cancellazione</strong> delle pagine {{pages}}?" 
+      remove_warning: "Confermi la <strong class='warning'>cancellazione</strong> delle pagine %{pages}?" 
     snippets:
       remove_warning: "Confermi la <strong class='warning'>cancellazione</strong> dei frammenti (snippet) salvati?"   
     users: 
